@@ -60,7 +60,7 @@ Each player's fleet contains 5 different ships:
 
 You and your opponent sit facing each other and neighter can see the other's ocean grid. Place your fleet of 5 ships on the ocean grid.
 
-###Rules for placing ships:
+### Rules for placing ships:
 
 Place each ship in any horizontal or vertical position but not diagonally.
 Don't place a ship so that any part of it overlaps letters, numbers, the edge of the grid or another ship.
