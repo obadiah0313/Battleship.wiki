@@ -28,3 +28,4 @@ Windows, Mac, iOS, Android
 
 A splash screen will start the game and followed up by a main menu. Main menu including buttons for Play, High Score, Settings and other.
 
+![](https://github.com/obadiah0313/Battleship/blob/master/Capture.PNG)
