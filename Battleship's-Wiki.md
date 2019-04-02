@@ -79,3 +79,45 @@ Once all the holes in any one ship are filled with red pegs, the ship will sink.
 ### End of the Game
 
 If you are the first player to sink your opponent's entire fleet of 5 ships, you win the game.
+
+## List of File Description
+
+1. DeploymentController : This file use to handle deployment input and draw deployment. can get ship then mouse click.
+2. DiscoveryController : this file use to handle discovery input.
+3. EndingGameController : To handle end game input.
+4. GameController : use to handle user input
+5. GameLogic- Main
+6. GameResources : to load and show font , images , sound and music.
+7. GameState : use to load and save score.
+8. MenuController : handle main menu input.
+9. UtilityFunctions : thi file use to fraw the field, background and animation.
+10. AIHardPlayer： is a type of player. This AI will know directions of ships when it has found 2 ship tiles and will try to destroy that ship.
+11. AIMediumPlayer： is a type of AIPlayer where it will try and destroy a ship if it has found a ship
+12. AIOption ： The different AI levels.
+13. AIPlayer ：is a type of player. It can readomly deploy ships, it also has the functionality to generate coordinates and shoot at tiles
+14. AttackResult： gives the result after a shot has been made.
+15. BattleShipsGame： controls a big part of the game. It will add the two players to the game and make sure that both players ships are all deployed before starting the game.
+16. direction： the ship can be oriented.
+17. ISeaGrid:defines the read only interface of a Grid. This allows each player to see and attack their opponents grid.
+18. player : has its own _PlayerGrid, and can see an _EnemyGrid, it can also check if all ships are deployed and if all ships are detroyed. A Player can also attach.
+19. ResultOfAttack： The result of an attack.
+20. SeaGrid ：The SeaGrid is the grid upon which the ships are deployed.
+21. SeaGridAdapter : allows for the change in a sea grid view. Whenever a ship is presented it changes the view into a sea tile instead of a ship tile.
+22. Ship: all the details about itself.example ,the shipname,size, number of hits taken and the location. Its able to add tiles, remove, hits taken and if its deployed and destroyed.
+23. ShipName :The names of all of the ships in the gam
+24. Tile ： knows its location on the grid, if it is a ship and if it has been shot before
+25. TileView： The values that are visable for a given tile.
+
+## List of functional issues discovered and documented
+
+1. src/DeploymentController.vb - Deploying a ship on a certain grid needs to be clicked 3 blocks above the said grid.
+2. src/model/AIOption.vb - Selecting a different difficulty level makes no difference to the game-play.
+3. src/model/AIMediumPlayer.vb - Doesn't work, AI difficulty stays the same as default after selecting.
+4. src/model/AIHardPlayer.vb - Doesn't work, same as 3.
+5. src/model/Direction.vb - Difficulty with changing ship directions while placing them, and sometimes cannot even change at all.
+
+## List of any files not being used (if any) 
+
+1. src/model/AIHardPlayer.vb - Selecting the hard difficulty does not make the game harder, stays default.
+2. src/model/AIMediumPlayer.vb - Selecting the medium difficulty makes no difference to the game-play, same as 1.
+3. src/model/AIOption.vb - Since these different difficulties cannot be selected, it makes no difference to the AI gameplay, thus causing this file to be useless.
