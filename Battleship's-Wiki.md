@@ -121,3 +121,7 @@ If you are the first player to sink your opponent's entire fleet of 5 ships, you
 1. src/model/AIHardPlayer.vb - Selecting the hard difficulty does not make the game harder, stays default.
 2. src/model/AIMediumPlayer.vb - Selecting the medium difficulty makes no difference to the game-play, same as 1.
 3. src/model/AIOption.vb - Since these different difficulties cannot be selected, it makes no difference to the AI gameplay, thus causing this file to be useless.
+
+## Bugs
+
+1. 
