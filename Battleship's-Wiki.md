@@ -27,3 +27,4 @@ Windows, Mac, iOS, Android
 # Game screens and flow
 
 A splash screen will start the game and followed up by a main menu. Main menu including buttons for Play, High Score, Settings and other.
+
