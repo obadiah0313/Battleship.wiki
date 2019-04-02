@@ -1,7 +1,6 @@
 # Team and Title Details
 
-### Tutorial Group 1
-Team: 5
+### Tutorial Group 1 Team 5
 
 Obadiah Hii Neng Cherng - 101219548
 
