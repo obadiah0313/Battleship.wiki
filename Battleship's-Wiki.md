@@ -32,6 +32,12 @@ A splash screen will start the game and followed up by a main menu. Main menu in
 
 # User Interface
 
+The game interface will consist of two 10 by 10 grids, one representing your own ship grid and the other representing your opponent. You can interact with this simple UI by clicking on each square on the opponent's grid in your own turn. Doing so will mark the block or hit or miss based on the opponent's ship layout. The hit will be represented by X and the miss represented by Dot.
+
+### Main menu
+
+The main menu can be clicked on the button to allow the player to start the game or exit the program.
+
 # Gameplay
 
 ### Components
