@@ -47,7 +47,7 @@ The main menu can be clicked on the button to allow the player to start the game
 ### Assets
 
 * Map
-* Battleship ImagesImages
+* Battleship Images
 
 Each player's fleet contains 5 different ships:
 
