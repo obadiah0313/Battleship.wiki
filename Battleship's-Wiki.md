@@ -123,5 +123,8 @@ If you are the first player to sink your opponent's entire fleet of 5 ships, you
 3. src/model/AIOption.vb - Since these different difficulties cannot be selected, it makes no difference to the AI gameplay, thus causing this file to be useless.
 
 ## Bugs
+1. Once you start the game, there are not exit or reset button.
+2. There only got 2 direction button, there should be 2 more like left and right.
 
-1. 
+## Extension Idea
+1.
