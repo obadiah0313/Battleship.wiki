@@ -52,8 +52,9 @@ The main menu can be clicked on the button to allow the player to start the game
 * 2 runners of red pegs
 * Label sheet
 
-![](http://www.targets.ws/shooting-targets/battleship-target-1.gif)
 Each player's fleet contains 5 different ships:
+
+![](http://www.targets.ws/shooting-targets/battleship-target-1.gif)
 
 * Carrier (5 holes)
 * Battleship (4 holes)
