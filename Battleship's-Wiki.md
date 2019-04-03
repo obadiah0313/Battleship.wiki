@@ -131,4 +131,4 @@ If you are the first player to sink your opponent's entire fleet of 5 ships, you
 
 ## Extension Idea
 1. Add rotate button while placing ship, like change it from right to top.
-2. Add the exit button not to let the user quit the game. 
+2. Add the exit button when they choose the place of the ship. 
