@@ -46,11 +46,8 @@ The main menu can be clicked on the button to allow the player to start the game
 
 ### Assets
 
-* 2 game units
-* 10 plastic ships
-* 4 runners of white pegs
-* 2 runners of red pegs
-* Label sheet
+* Map
+* Battleship ImagesImages
 
 Each player's fleet contains 5 different ships:
 
@@ -61,6 +58,16 @@ Each player's fleet contains 5 different ships:
 * Cruiser (3 holes)
 * Submarine (3 holes)
 * Destroyer (2 holes)
+
+* Audio:
+
+1. Background Sound
+
+2. Start& Finish& Win& Lose game sound
+
+3. Miss hit & hit-ed sound
+
+4. Ship-destroy's sound
 
 ### Setup
 
