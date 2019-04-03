@@ -64,7 +64,7 @@ Each player's fleet contains 5 different ships:
 
 ### Setup
 
-You and your opponent sit facing each other and neighter can see the other's ocean grid. Place your fleet of 5 ships on the ocean grid.
+You and your opponent sit facing each other and neither can see the other's ocean grid. Place your fleet of 5 ships on the ocean grid.
 
 ### Rules for placing ships:
 
@@ -80,11 +80,11 @@ It's a miss! If you call out a shot location not occupied by a ship on your oppo
 
 ### Sinking a Ship
 
-Once all the holes in any one ship are filled with red pegs, the ship will sink. The owner of that ship must announce which ship was sunk.
+When all the holes in any one ship are loaded up with red pegs, the ship will sink. The owner must declare which one of his/her ships was sunk.
 
 ### End of the Game
 
-If you are the first player to sink your opponent's entire fleet of 5 ships, you win the game.
+You will win the game if you are the first player to sink your opponent's entire fleet of 5 ships.
 
 ## List of File Description
 
@@ -92,7 +92,7 @@ If you are the first player to sink your opponent's entire fleet of 5 ships, you
 2. DiscoveryController : this file use to handle discovery input.
 3. EndingGameController : To handle end game input.
 4. GameController : use to handle user input
-5. GameLogic- Main
+5. GameLogic : Main
 6. GameResources : to load and show font , images , sound and music.
 7. GameState : use to load and save score.
 8. MenuController : handle main menu input.
@@ -119,14 +119,14 @@ If you are the first player to sink your opponent's entire fleet of 5 ships, you
 1. src/DeploymentController.vb - Deploying a ship on a certain grid needs to be clicked 3 blocks above the said grid.
 2. src/model/AIOption.vb - Selecting a different difficulty level makes no difference to the game-play.
 3. src/model/AIMediumPlayer.vb - Doesn't work, AI difficulty stays the same as default after selecting.
-4. src/model/AIHardPlayer.vb - Doesn't work, same as 3.
-5. src/model/Direction.vb - Difficulty with changing ship directions while placing them, and sometimes cannot even change at all.
+4. src/model/AIHardPlayer.vb - Doesn't work, same as the Medium level AI player.
+5. src/model/Direction.vb - Hard or fail to change the direction of ships while placing them.
 
 ## List of any files not being used (if any) 
 
-1. src/model/AIHardPlayer.vb - Selecting the hard difficulty does not make the game harder, stays default.
-2. src/model/AIMediumPlayer.vb - Selecting the medium difficulty makes no difference to the game-play, same as 1.
-3. src/model/AIOption.vb - Since these different difficulties cannot be selected, it makes no difference to the AI gameplay, thus causing this file to be useless.
+1. AIHardPlayer.vb - The difficulty stayed at easy make this file no needed in the program.
+2. AIMediumPlayer.vb - The difficulty stayed at easy make this file no needed in the program, same as 1.
+3. AIOption.vb - This file is became useless when there is no change of difficulty for the game.
 
 ## Bugs
 1. Once you start the game, there are not exit or reset button.
