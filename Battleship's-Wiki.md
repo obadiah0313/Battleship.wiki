@@ -40,6 +40,7 @@ The main menu can be clicked on the button to allow the player to start the game
 
 # Gameplay
 
+![](https://dryuc24b85zbr.cloudfront.net/tes/resources/11201936/image?width=500&height=500&version=1453758913420)
 ### Components
 
 * 2 game units
