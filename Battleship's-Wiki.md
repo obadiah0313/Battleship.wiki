@@ -130,10 +130,9 @@ If you are the first player to sink your opponent's entire fleet of 5 ships, you
 
 ## Bugs
 1. Once you start the game, there are not exit or reset button.
-2. Once the AI hit something
-3. Cannot place the ship properly.
-4. Once we change the location of ship or reset it the game cannot start.
-5. Even all our ship had been destroyed, game still continue until the AI destroyed the enemy's Tug.
+2. Cannot place the ship properly.
+3. Once we change the location of ship or reset it the game cannot start.
+4. Even all our ship had been destroyed, game still continue until the AI destroyed the enemy's Tug.
 
 ## Extension Idea
 1. Add rotate button while placing ship, like change it from right to top.
