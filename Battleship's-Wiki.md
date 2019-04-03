@@ -42,7 +42,7 @@ The main menu can be clicked on the button to allow the player to start the game
 
 # Gameplay
 
-![](https://dryuc24b85zbr.cloudfront.net/tes/resources/11201936/image?width=500&height=500&version=1453758913420)
+![](https://i.pinimg.com/originals/82/75/0a/82750a49e05fb140cbf2b1e5a5a48180.jpg)
 
 ### Components
 
