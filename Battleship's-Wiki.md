@@ -32,6 +32,8 @@ A splash screen will start the game and followed up by a main menu. Main menu in
 
 # User Interface
 
+![](http://www.excelsupersite.com/wp-content/uploads/2017/02/2015-05-04-12_17_38-ESSE0008-BattleShip.xlsx-Excel.png)
+
 The game interface will consist of two 10 by 10 grids, one representing your own ship grid and the other representing your opponent. You can interact with this simple UI by clicking on each square on the opponent's grid in your own turn. Doing so will mark the block or hit or miss based on the opponent's ship layout. The hit will be represented by X and the miss represented by Dot.
 
 ### Main menu
@@ -41,6 +43,7 @@ The main menu can be clicked on the button to allow the player to start the game
 # Gameplay
 
 ![](https://dryuc24b85zbr.cloudfront.net/tes/resources/11201936/image?width=500&height=500&version=1453758913420)
+
 ### Components
 
 * 2 game units
@@ -48,6 +51,7 @@ The main menu can be clicked on the button to allow the player to start the game
 * 4 runners of white pegs
 * 2 runners of red pegs
 * Label sheet
+
 ![](http://www.targets.ws/shooting-targets/battleship-target-1.gif)
 Each player's fleet contains 5 different ships:
 
