@@ -55,12 +55,6 @@ Each player's fleet contains 5 different ships:
 
 ![](http://www.targets.ws/shooting-targets/battleship-target-1.gif)
 
-* Carrier (5 holes)
-* Battleship (4 holes)
-* Cruiser (3 holes)
-* Submarine (3 holes)
-* Destroyer (2 holes)
-
 * Audio:
 
 1. Background Sound
