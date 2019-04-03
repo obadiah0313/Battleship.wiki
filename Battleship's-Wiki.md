@@ -44,6 +44,8 @@ The main menu can be clicked on the button to allow the player to start the game
 
 ![](https://i.pinimg.com/originals/82/75/0a/82750a49e05fb140cbf2b1e5a5a48180.jpg)
 
+![](https://phaser.io/content/news/2018/10/battleships-armada2.png)
+
 ### Assets
 
 * Map
