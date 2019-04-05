@@ -89,6 +89,24 @@ When all the holes in any one ship are loaded up with red pegs, the ship will si
 
 You will win the game if you are the first player to sink your opponent's entire fleet of 5 ships.
 
+## Coding Standards
+1. Do use PascalCasing for class names and method names:
+
+2. Do use camelCasing for method arguments and local variables:
+
+3. Use meaningful names for variables.
+
+4. Write only one statement per line.
+
+5. Write only one declaration per line.
+
+6. If continuation lines are not indented automatically, indent them one tab stop (four spaces).
+
+7. Add at least one blank line between method definitions and property definitions.
+
+8. Use parentheses to make clauses in an expression apparent, as shown in the following code.
+
+
 ## List of File Description
 
 1. DeploymentController : This file use to handle deployment input and draw deployment. can get ship then mouse click.
