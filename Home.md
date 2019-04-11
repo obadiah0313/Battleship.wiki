@@ -159,3 +159,4 @@ You will win the game if you are the first player to sink your opponent's entire
 1. Add the exit button for exit to the main page when they choose the place of the ship or playing the game. 
 2. Add the description to let player know how to play it.
 3. Add one button to change the background music.
+4. List down the enemy ship name that had been destroyed.
