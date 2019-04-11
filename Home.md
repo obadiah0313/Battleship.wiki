@@ -150,10 +150,9 @@ You will win the game if you are the first player to sink your opponent's entire
 3. AIOption.vb - This file is became useless when there is no change of difficulty for the game.
 
 ## Bugs
-1. Once player start the game, there are not exit button to let them exit to main page..
-2. Cannot place the ship properly, like player want put the ship at point[2,2] until point[2,5], but when the player click on point[2,2] the ship may on[5,7].
-3. Once we change the location of ship or reset the game few time, the game cannot start. It is because the start button missing.
-4. Sometime when player click the rotate button, some ship will not change.
+1. Cannot place the ship properly, like player want put the ship at point[2,2] until point[2,5], but when the player click on point[2,2] the ship may on[5,7].
+2. Once we change the location of ship or reset the game few time, the game cannot start. It is because the start button missing.
+3. Sometime when player click the random button, some ship will not change.
 
 ## Extension Idea
 1. Add the exit button for exit to the main page when they choose the place of the ship or playing the game. 
