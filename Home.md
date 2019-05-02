@@ -153,10 +153,14 @@ You will win the game if you are the first player to sink your opponent's entire
 1. Cannot place the ship properly, like player want put the ship at point[2,2] until point[2,5], but when the player click on point[2,2] the ship may on[5,7].
 2. Once we change the location of ship or reset the game few time, the game cannot start. It is because the start button missing.
 3. Sometime when player click the random button, some ship will not change.
+4. Fix the bug different game level easy, medium and hard.
+5. Fix the bug the score cannot save into text file.  
 
 ## Extension Idea
-1. Add the exit button for exit to the main page when they choose the place of the ship or playing the game. 
-2. Add the description to let player know how to play it.
-3. Add button music ON/OFF
+1. Add the pause button for pause to the main page when they playing the game. 
+2. Add the Help button description to let player know how to play it.
+3. Add button music ON/OFF.
 4. Show down how many enemy's battleship left.
-5. 
+5. Add the button sound when clicked.
+6. Add the different game level in player available shot in game play. 
+7. 
