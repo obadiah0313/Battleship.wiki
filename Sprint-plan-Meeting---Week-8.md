@@ -22,7 +22,8 @@ Date/Location: 02-May-2019 at 13:54 in A302
 * Estimates the time needed for the tasks to be updated.
 * Change the wallpaper of the interface.
 * Change the font of the game which show cleared.
-* 
+* Add in the timer for the difficulties level.
+* Display the Difficulties level at in the Score pages.
 
 
 
@@ -40,7 +41,16 @@ End Time: 3:15pm
 
 ### Decisions
 * The practice that our team should be improve is the communication between the team about the product due to the version control systems in the GitHub.
+* Obadiah will update the product and sprint backlog in Trello board.
+* Estimate time for work is no needed within this sprint.
+* Lik Chan will edit the interface of the game including wallpaper and the font.
+* Obadiah will add in the timer function for the game play difficulties.
+* Albert will add in the difficulties level of the game in the score page.
 
 ### Actions
-1.	The team members will inform in the slack once each of us make commitments to the repository.
-2.	
+1. The team members will inform in the slack once each of us make commitments to the repository.
+2. 02-May, OH, Update the product and sprint backlog in Trello board.
+2. 03-May, LC, Edit the interface.
+3. 04-May, OH, Insert the timer for game play.
+4. 05-May, AT, Add the difficulties level to the score page.
+
