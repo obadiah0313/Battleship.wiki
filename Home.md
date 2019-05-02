@@ -157,5 +157,6 @@ You will win the game if you are the first player to sink your opponent's entire
 ## Extension Idea
 1. Add the exit button for exit to the main page when they choose the place of the ship or playing the game. 
 2. Add the description to let player know how to play it.
-3. Add one button to change the background music.
+3. Add button music ON/OFF
 4. Show down how many enemy's battleship left.
+5. 
